@@ -1,0 +1,8 @@
+# 设置Qt平台插件路径
+$env:QT_QPA_PLATFORM_PLUGIN_PATH = ".venv\Lib\site-packages\PyQt5\Qt5\plugins\platforms"
+
+# 添加QtWebEngineProcess.exe路径到PATH
+$env:PATH += ";.venv\Lib\site-packages\PyQt5\Qt5\bin"
+
+# 运行主程序
+python main_window.py
