@@ -4,7 +4,6 @@ XML处理器 - XML解析、清理和标签统一化处理
 """
 
 import re
-import json
 from typing import Optional, Dict, List, Any
 from lxml import etree
 

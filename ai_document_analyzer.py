@@ -5,18 +5,11 @@ AI文档分析器 - 主要协调器
 """
 
 import json
-import concurrent.futures
 import time
 import re
-import traceback
 from typing import Dict, List, Optional, Any, Tuple
 
 # 导入各个功能模块
-try:
-    from lxml import etree
-except ImportError:
-    etree = None
-
 from knowledge_base import KnowledgeDatabase
 from unified_ai_client import UnifiedAIClient, AIApiClient  # 支持新的统一客户端
 from xml_processor import XMLProcessor
